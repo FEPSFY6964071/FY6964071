@@ -172,7 +172,126 @@
  <h3 id="Causes"><u>Causes</u></h3>
 <p>Internal combustion engine vehicles have been a mass contributor to air pollution for decades, by emitting pollutants into the atmosphere through burning fossil fuels <a href="#ref-EPA2026" class="link_colour">(EPA, 2026)</a>, with most of these greenhouse gas emissions being a result from the combustion of petroleum-based products in ICE vehicles <a href="#ref-EPA2026" class="link_colour">(EPA, 2026)</a>. These emissions include gases, such as carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O). Over time, these pollutants accumulate, especially in traffic dense areas such as cities and motorways, reducing the overall air quality in those areas. To fuel internal combustion engines, it takes mining and separating crude oil into different sections to make diesel fuel <a href="#ref-Britannnica2026" class="link_colour">(Britannica, 2026)</a>, which itself releases toxic gases to the atmosphere. Combined with the burning of fuels inside these engines, it leads to a massive output of gases into the air only from the transportation sector.</p>
 <p>Transportation remains as one of the highest leading causes of greenhouse gas emissions in developed countries. One example being the United States of America, with the emissions from fossil fuel combustion increasing by “19%” between 1990 to 2022 <a href="#ref-EPA2026" class="link_colour">(EPA, 2026)</a>. Due to the increase of CO2 emissions, it does mean that pollution of the air has increased as well, leading to many environments being affected along with the organisms that live in it, ranging from humans to other animals. For example, due to this increase of emissions, it has impacted human health in ways that lead to death, such as undernutrition, malaria, diarrhoea and heat stress <a href="#ref-WHO2023" class="link_colour">(WHO, 2023)</a>. Not only that, but it also creates harmful environments for people to live in, varying from heat waves, storms, floods, and hurricanes destroying people’s homes. As well as destroying homes, it destroys farmland with many farmers losing their yield, not being able to support themselves, and food not being able to be delivered to supermarkets, as all the agriculture has died out leading to shortages of food. This then affects peoples’ basic needs as they do not have access to food regularly.</p> 
-<p>Additionally, it leaves a permanent impact on animals that thrive off this land that has been damaged. Not only do they lose their source of food, but they also lose their habitats due to the constant changing of climates, overall leading to many species becoming extinct.</p>
+<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+    <script type="text/javascript">
+        google.charts.load('current', {'packages':['corechart']});
+        google.charts.setOnLoadCallback(drawChart);
+
+        function drawChart() {
+
+            var data = google.visualization.arrayToDataTable([
+                ['Year', 'GHG Emissions'],
+                ['1990', 1520],
+                ['1991', 1480],
+                ['1992', 1540],
+                ['1993', 1580],
+                ['1994', 1640],
+                ['1995', 1680],
+                ['1996', 1730],
+                ['1997', 1750],
+                ['1998', 1800],
+                ['1999', 1870],
+                ['2000', 1910],
+                ['2001', 1880],
+                ['2002', 1920],
+                ['2003', 1930],
+                ['2004', 1970],
+                ['2005', 1980],
+                ['2006', 1980],
+                ['2007', 1980],
+                ['2008', 1870],
+                ['2009', 1800],
+                ['2010', 1810],
+                ['2011', 1770],
+                ['2012', 1750],
+                ['2013', 1750],
+                ['2014', 1790],
+                ['2015', 1800],
+                ['2016', 1840],
+                ['2017', 1860],
+                ['2018', 1890],
+                ['2019', 1890],
+                ['2020', 1630],
+                ['2021', 1820],
+                ['2022', 1810]
+            ]);
+
+            var options = {
+                backgroundColor: '#ececec',
+
+                chartArea: {
+                    left: 100,
+                    top: 50,
+                    width: '75%',
+                    height: '70%'
+                },
+
+                legend: 'none',
+
+                colors: ['#7ea93a'],
+
+                lineWidth: 3,
+
+                hAxis: {
+                    slantedText: true,
+                    slantedTextAngle: 90,
+                    textStyle: {
+                        fontSize: 12
+                    }
+                },
+
+                vAxis: {
+                    title: 'GHG Emissions (Million Metric Tons of CO₂ Equivalent)',
+                    minValue: 0
+                }
+            };
+
+            var chart = new google.visualization.LineChart(
+                document.getElementById('chart_div')
+            );
+
+            chart.draw(data, options);
+        }
+    </script>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#ececec;
+        }
+
+        .title-bar{
+            background:#4f7f52;
+            color:white;
+            text-align:center;
+            padding:18px;
+            font-size:20px;
+            font-weight:bold;
+        }
+
+        #chart_div{
+            width:900px;
+            height:600px;
+            margin:20px auto;
+        }
+
+        .footnote{
+            width:900px;
+            margin:0 auto 20px;
+            font-size:14px;
+            line-height:1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="title-bar">
+    Greenhouse Gas Emissions from Transportation, 1990–2022
+</div>
+    <p>Additionally, it leaves a permanent impact on animals that thrive off this land that has been damaged. Not only do they lose their source of food, but they also lose their habitats due to the constant changing of climates, overall leading to many species becoming extinct.</p>
    </div>
     
    <div id="Solutions_InText">
