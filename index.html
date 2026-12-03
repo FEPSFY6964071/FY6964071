@@ -189,6 +189,12 @@ var data = google.visualization.arrayToDataTable([
   ['Plug-In Hybrid', 163],
   ['Battery EV', 63]
   ]);
+// Add 'g/km' units to the hover tooltip
+      var formatter = new google.visualization.NumberFormat({
+        suffix: ' g/km',
+        fractionDigits: 0
+      });
+      formatter.format(data, 1);
 var options = {
 title: 'Life-Cycle Greenhouse Gas Emissions of Transport Vehicles',
  width: 700,
